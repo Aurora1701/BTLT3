@@ -1,0 +1,45 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <style>
+        h1{
+            text-align: center;
+        }
+        main {
+            border: solid black 2px;
+            height: fit-content;
+            width: 600px;
+            margin: auto;
+            box-sizing: border-box;
+        }
+        .main2,.main3 {
+            box-sizing: border-box;
+        }
+        main::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+    </style>
+    <body>
+        <h1><b>Home page</b></h1>
+        <main class="main1">
+        <p>Logo - University name</p>
+        <nav>
+            <p><u>Presentation</u> <u>Studies</u>  <u>Staff</u></p>
+        </nav>
+        <div class="main2" style="float: left; width: 50%;">
+        <p><b>News</b> <br> News 1 - Date <br>Description <br> <br>News 2 - Date <br>Description</p>
+        </div>
+        <div class="main3" style="border-left: solid black 2px; float: left; width: 50%;">
+        <p><b>Announcements</b> <br> Open course 1 <br>Description <br><br>Open course 2 <br>Description</p>
+        </div>
+        <br>
+        <p align="center">Contact :  <a href="">info@university.com</a> <br> (c) University,2011</p>
+        </main>
+    </body>
+    </html>
